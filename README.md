@@ -1,59 +1,56 @@
-# MeuProjeto
+# Login Page 🔐
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.1.
+Aplicação web em Angular com fluxo completo de autenticação: telas de login e
+cadastro, área do usuário protegida por guarda de rota e edição de perfil.
 
-## Development server
+## Funcionalidades
 
-To start a local development server, run:
+- Login e cadastro de usuários (`pages/login` e `pages/signup`)
+- Área do usuário com edição de perfil (`pages/user` e `pages/edit-user`)
+- Proteção de rotas com `auth-guard`, para páginas que exigem login
+- Serviços dedicados de autenticação, usuário, tema e clima
+  (`services/login.ts`, `user.service.ts`, `theme.service.ts`,
+  `weather.service.ts`)
+- Componentes reutilizáveis de layout de login e campo de entrada
+  (`componets/default-login-layout` e `componets/primaryinput`)
+- Notificações visuais com ngx-toastr
 
-```bash
-ng serve
-```
+## Tecnologias
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 21 e TypeScript
+- SCSS
+- RxJS
+- ngx-toastr
 
-## Code scaffolding
+## Como rodar
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Pré-requisitos: Node.js e npm instalados.
 
-```bash
-ng generate component component-name
-```
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/lypeaugusto/Login-page.git
+   cd Login-page
+   ```
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+3. Suba o servidor de desenvolvimento:
+   ```bash
+   npm start
+   ```
+4. Abra `http://localhost:4200/` no navegador.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Para gerar a versão de produção: `npm run build:prod`.
+Para rodar os testes: `npm test`.
 
-```bash
-ng generate --help
-```
+## O que aprendi
 
-## Building
+- Estruturar uma aplicação Angular por páginas, componentes e serviços
+- Controlar acesso a rotas com guardas de autenticação
+- Consumir serviços externos (clima) e dar feedback ao usuário com
+  notificações
 
-To build the project run:
+## Autor
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Felype Augusto — [GitHub](https://github.com/lypeaugusto)
